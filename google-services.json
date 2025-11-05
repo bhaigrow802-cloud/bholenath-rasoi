@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "19050452495",
+    "project_id": "bholenath-rasio",
+    "storage_bucket": "bholenath-rasio.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:19050452495:android:15b9ef4233e621610bb57a",
+        "android_client_info": {
+          "package_name": "com.bholenath.rasoi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6gg5iqGsb5hjZmw6pW1u9fObFCorkr8I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
